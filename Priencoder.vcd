@@ -1,0 +1,62 @@
+$date
+	Fri Aug 28 17:30:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module Priencoder_tb $end
+$var wire 2 ! Y [1:0] $end
+$var reg 4 " D [3:0] $end
+$scope module dut $end
+$var wire 4 # D [3:0] $end
+$var wire 2 $ Y [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#10000
+b1 "
+b1 #
+#20000
+b1 !
+b1 $
+b10 "
+b10 #
+#30000
+b11 "
+b11 #
+#40000
+b10 !
+b10 $
+b100 "
+b100 #
+#50000
+b110 "
+b110 #
+#60000
+b111 "
+b111 #
+#70000
+b11 !
+b11 $
+b1000 "
+b1000 #
+#80000
+b1011 "
+b1011 #
+#90000
+b1111 "
+b1111 #
+#100000
